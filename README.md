@@ -15,7 +15,7 @@ I'm building practical skills in security monitoring, log analysis, and incident
 - Documenting investigations as written walkthroughs.
 
 ## Portfolio
-[SOC Portfolio]: investigation walkthroughs and technical notes.
+Investigation walkthroughs and technical notes.
 
 ## Tools & Skills
 Splunk Enreprise, Windows Event Logs, log analysis, Sysmon, Threat Detection, Email Artifact Recovery, MITRE ATT&CK Framework, Cyber Kill Chain, MISP(Introductory Experience), Autopsy, Wireshark, PCAP Analysis, Network Traffic Analysis, DeepBlueCLI, The Hive, Security Fundamentals, Network Fundamentals.
