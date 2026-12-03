@@ -1,24 +1,25 @@
 # Rodrigo
 
-**Aspiring SOC Analyst | Blue Team | BTL1 Candidate**
+**Aspiring Cybersecurity Professional | Blue Team**
 
-I'm building practical skills in security monitoring, log analysis, and incident investigation, with a focus on entry-level SOC roles.
+I'm building practical skills in security monitoring, log analysis, and incident investigation, with a focus on entry-level Cybersecurity roles.
 
 ## Certificates
 - Google Cybersecurity Professional Certificate (Coursera) 
-- Blue Team Level1 (BTL1) (Centri) (Currently)
+- Blue Team Level1 (BTL1) (Centri) 
+- CompTIA Security+ (Currently Studying)
   
 ## Current Focus
-- Completing Blue Team Level 1 (BTL1)
+- CompTIA Security+ 
 - Investigating Events in Splunk.
 - Documenting investigations as written walkthroughs.
 
 ## Portfolio
-[SOC Portfolio](coming soon): investigation walkthroughs and technical notes.
+[SOC Portfolio]: investigation walkthroughs and technical notes.
 
 ## Tools & Skills
-Splunk, Windows Event Logs, log analysis, incident triage
+Splunk Enreprise, Windows Event Logs, log analysis, Sysmon, Threat Detection, Email Artifact Recovery, MITRE ATT&CK Framework, Cyber Kill Chain, MISP(Introductory Experience), Autopsy, Wireshark, PCAP Analysis, Network Traffic Analysis, DeepBlueCLI, The Hive, Security Fundamentals, Network Fundamentals.
 
 ## Contact
-[LinkedIn] | [Email]
+rodrigo.alves6078@gmail.com
 
