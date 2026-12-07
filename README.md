@@ -21,5 +21,6 @@ Investigation walkthroughs and technical notes.
 Splunk Enreprise, Windows Event Logs, log analysis, Sysmon, Threat Detection, Email Artifact Recovery, MITRE ATT&CK Framework, Cyber Kill Chain, MISP(Introductory Experience), Autopsy, Wireshark, PCAP Analysis, Network Traffic Analysis, DeepBlueCLI, The Hive, Security Fundamentals, Network Fundamentals.
 
 ## Contact
-rodrigo.alves6078@gmail.com
+Gmail: rodrigo.alves6078@gmail.com
+Linkedin: http://www.linkedin.com/in/rodrigo-alves-07a0a6454
 
